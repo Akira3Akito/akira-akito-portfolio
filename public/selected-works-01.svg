@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1434" viewBox="0 0 1024 1434">
+  <rect width="1024" height="1434" fill="#000"/>
+  <g fill="#1c1917" font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="60" width="944" height="1314" rx="36" fill="#111" stroke="#292524"/>
+    <text x="512" y="640" fill="#fafaf9" font-size="54" font-weight="700">Selected Works 01</text>
+    <text x="512" y="710" fill="#a8a29e" font-size="28">ここに送っていただいた作品コラージュ1枚目を配置</text>
+    <text x="512" y="760" fill="#78716c" font-size="22">public/selected-works-01.png に差し替えるだけでOK</text>
+  </g>
+</svg>
